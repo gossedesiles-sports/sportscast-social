@@ -1,0 +1,37 @@
+{
+  "week": "2026-11-30",
+  "posts": [
+    {
+      "slug": "mardi-a-decouvrir-pedaleuses",
+      "series": "decouvrir",
+      "caption": "Ta prochaine pépite audio. On te fait découvrir Les Pédaleuses.\n\n🎧 Écoute gratuite sur sportscast.studio (lien en bio)\n\n#podcast #cyclisme #sportscast",
+      "files": [
+        "images/2026-11-30/mardi-a-decouvrir-pedaleuses-post.png",
+        "images/2026-11-30/mardi-a-decouvrir-pedaleuses-story.png"
+      ]
+    },
+    {
+      "slug": "jeudi-carrousel",
+      "series": "selection",
+      "caption": "Notre sélection de la semaine.\n\n1. Entre les potos\n2. Court N°1\n3. Late Football Club\n4. Course Epique\n\n🎧 Écoute gratuite sur sportscast.studio (lien en bio)\n\n#podcast #sport #sportscast",
+      "files": [
+        "images/2026-11-30/jeudi-carrousel-carrousel-01.png",
+        "images/2026-11-30/jeudi-carrousel-carrousel-02.png",
+        "images/2026-11-30/jeudi-carrousel-carrousel-03.png",
+        "images/2026-11-30/jeudi-carrousel-carrousel-04.png",
+        "images/2026-11-30/jeudi-carrousel-carrousel-05.png",
+        "images/2026-11-30/jeudi-carrousel-carrousel-06.png"
+      ]
+    },
+    {
+      "slug": "vendredi-weekend-on-refait-la-f1",
+      "series": "weekend",
+      "caption": "GP d’Abou Dhabi · dimanche 14 h. Pour ton week-end, on te conseille On Refait la F1.\n\n🎧 Écoute gratuite sur sportscast.studio (lien en bio)\n\n#podcast #formule1 #sportscast",
+      "files": [
+        "images/2026-11-30/vendredi-weekend-on-refait-la-f1-post.png",
+        "images/2026-11-30/vendredi-weekend-on-refait-la-f1-story.png"
+      ]
+    }
+  ],
+  "errors": []
+}
