@@ -1,0 +1,16 @@
+{"week":"2026-11-30","posts":[
+{"slug":"mardi-a-decouvrir-pedaleuses","series":"decouvrir","sport":"Cyclisme","headline":1,"tagline":1,
+ "name":"Les Pédaleuses","line2":"Route, gravel ou VTT : des femmes cyclistes racontent leur parcours pour t’aider à oser.",
+ "handle":"","url":"https://sportscast.studio/podcasts/84",
+ "cover":"https://image.ausha.co/ecFyxcvShqoqTd2T9qtz0jg2md6HBLddNTfIBaRf_1400x1400.jpeg?t=1785221864"},
+{"slug":"jeudi-carrousel","series":"selection","sport":"__multi","headline":"Notre sélection de la semaine.","tagline":2,"items":[
+ {"name":"Entre les potos","line2":"Le show 100 % rugby de RMC, de l’actu nationale à l’international.","handle":"","sport":"Rugby","url":"https://sportscast.studio/podcasts/15","cover":"https://image.simplecastcdn.com/images/877fa72e-1127-47e2-8a42-20b8d19de7a8/e082ea41-4112-4e6e-adcb-3dcc4d0ef2d1/3000x3000/cropped_1792570581601.jpg?aid=rss_feed"},
+ {"name":"Court N°1","line2":"Pitkowski, Rech, Salliot et Serra analysent et débattent du tennis.","handle":"","sport":"Tennis","url":"https://sportscast.studio/podcasts/21","cover":"https://image.simplecastcdn.com/images/1fd73afa-ad51-414f-aa4b-53e39be70a2e/d97a4fdb-f488-486c-a863-ee3f78d96732/3000x3000/1400_podcastcourtn1_2026.jpg?aid=rss_feed"},
+ {"name":"Late Football Club","line2":"Nicolas Tourriol et les consultants CANAL+ refont l’actu du foot.","handle":"","sport":"Football","url":"https://sportscast.studio/podcasts/7","cover":"https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44559098/44559098-1759852419058-ff473d08b47d4.jpg"},
+ {"name":"Course Epique","line2":"Des récits de courses, de la route à l’ultra, pour tous les coureurs.","handle":"","sport":"Running","url":"https://sportscast.studio/podcasts/73","cover":"https://assets.pippa.io/shows/611d1f9906c05eaf33f406b8/1762449567274-f2a8bbe2-ac6a-4825-aa73-afde80a59100.jpeg"}
+]},
+{"slug":"vendredi-weekend-on-refait-la-f1","series":"weekend","sport":"Formule 1","headline":1,"tagline":3,
+ "name":"On Refait la F1","line2":"GP d’Abou Dhabi · dimanche 14 h",
+ "handle":"","url":"https://sportscast.studio/podcasts/34",
+ "cover":"https://assets.pippa.io/shows/cover/1712675672013-748830740b8338d09a812a1c980bb3b7.jpeg"}
+]}
