@@ -1,0 +1,14 @@
+{"week":"2026-12-07","posts":[
+{"slug":"mardi-a-decouvrir-la-sueur","series":"decouvrir","sport":"MMA","headline":2,"tagline":2,
+ "name":"La Sueur","line2":"MMA, UFC, boxe : Guillaume et Rust décortiquent l’actu des sports de combat.",
+ "handle":"","url":"https://sportscast.studio/podcasts/51",
+ "cover":"https://assets.pippa.io/shows/61a771bc0fef2533ad8dec11/1772658026357-36c7eccf-ca32-48f1-b102-9449f78474dc.jpeg"},
+{"slug":"jeudi-carrousel","series":"selection","sport":"__multi","headline":"Le choix de la rédac.","tagline":3,"items":[
+ {"name":"SAFE PACE","line2":"Running, trail, triathlon : Hugo Clément explore les sports d’endurance.","handle":"safepacemedia","sport":"Talk","url":"https://sportscast.studio/podcasts/59","cover":"https://assets.pippa.io/shows/6ad0950d94a3daa98ebbe54b/show-cover.jpeg"},
+ {"name":"Wiloo","line2":"Les analyses foot de Wiloo, en version audio de ses vidéos YouTube.","handle":"","sport":"Football","url":"https://sportscast.studio/podcasts/140","cover":"https://assets.pippa.io/shows/62fd0ceae0c13d001228edf9/1767475304759-1238c63d-46ad-425d-ada4-fcd455dd5d25.jpeg"}
+]},
+{"slug":"vendredi-weekend-integrale-rugby","series":"weekend","sport":"Rugby","headline":2,"tagline":0,
+ "name":"Intégrale Rugby","line2":"Bordeaux-Bègles – Stormers · dimanche 16 h 15",
+ "handle":"","url":"https://sportscast.studio/podcasts/20",
+ "cover":"https://image.simplecastcdn.com/images/1fd73afa-ad51-414f-aa4b-53e39be70a2e/d33d3d58-f736-4e72-a3e9-e2239deb6768/3000x3000/1400-podcasts-integrale-rugby-202.jpg?aid=rss_feed"}
+]}
