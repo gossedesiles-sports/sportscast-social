@@ -1,0 +1,38 @@
+{
+  "week": "2026-12-14",
+  "posts": [
+    {
+      "slug": "mardi-a-decouvrir-on-fait-le-poing",
+      "series": "decouvrir",
+      "caption": "Celui-là, tu ne le connais pas encore. On te fait découvrir On Fait Le Poing.\n\n🎧 Écoute gratuite sur sportscast.studio (lien en bio)\n\n#podcast #esport #sportscast",
+      "files": [
+        "images/2026-12-14/mardi-a-decouvrir-on-fait-le-poing-post.png",
+        "images/2026-12-14/mardi-a-decouvrir-on-fait-le-poing-story.png"
+      ]
+    },
+    {
+      "slug": "jeudi-carrousel",
+      "series": "selection",
+      "caption": "Cinq sports, cinq podcasts.\n\n1. SAFE PACE (@safepacemedia)\n2. Wiloo\n3. Cyclo-Topo\n4. F1 d’une Ère\n5. Airball\n\n🎧 Écoute gratuite sur sportscast.studio (lien en bio)\n\n#podcast #sport #sportscast",
+      "files": [
+        "images/2026-12-14/jeudi-carrousel-carrousel-01.png",
+        "images/2026-12-14/jeudi-carrousel-carrousel-02.png",
+        "images/2026-12-14/jeudi-carrousel-carrousel-03.png",
+        "images/2026-12-14/jeudi-carrousel-carrousel-04.png",
+        "images/2026-12-14/jeudi-carrousel-carrousel-05.png",
+        "images/2026-12-14/jeudi-carrousel-carrousel-06.png",
+        "images/2026-12-14/jeudi-carrousel-carrousel-07.png"
+      ]
+    },
+    {
+      "slug": "vendredi-weekend-rugby-confidential",
+      "series": "weekend",
+      "caption": "Stade Français – Toulouse · samedi 21 h. Pour ton week-end, on te conseille Rugby Confidential.\n\n🎧 Écoute gratuite sur sportscast.studio (lien en bio)\n\n#podcast #rugby #sportscast",
+      "files": [
+        "images/2026-12-14/vendredi-weekend-rugby-confidential-post.png",
+        "images/2026-12-14/vendredi-weekend-rugby-confidential-story.png"
+      ]
+    }
+  ],
+  "errors": []
+}
