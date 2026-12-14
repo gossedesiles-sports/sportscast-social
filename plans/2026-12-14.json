@@ -1,0 +1,17 @@
+{"week":"2026-12-14","posts":[
+{"slug":"mardi-a-decouvrir-on-fait-le-poing","series":"decouvrir","sport":"E-sport","headline":3,"tagline":3,
+ "name":"On Fait Le Poing","line2":"Tekken, Guilty Gear, Fatal Fury : l’actu du jeu de baston et de son esport, chaque semaine.",
+ "handle":"","url":"https://sportscast.studio/podcasts/136",
+ "cover":"https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/17833835/17833835-1631192379013-604ec7fa1df74.jpg"},
+{"slug":"jeudi-carrousel","series":"selection","sport":"__multi","headline":"Cinq sports, cinq podcasts.","tagline":0,"items":[
+ {"name":"SAFE PACE","line2":"Triathlon, running, trail : Hugo Clément et son équipe explorent l’endurance.","handle":"safepacemedia","sport":"Talk","url":"https://sportscast.studio/podcasts/59","cover":"https://assets.pippa.io/shows/6ad0950d94a3daa98ebbe54b/show-cover.jpeg"},
+ {"name":"Wiloo","line2":"Le foot vu par Wiloo, en version audio de ses vidéos YouTube.","handle":"","sport":"Football","url":"https://sportscast.studio/podcasts/140","cover":"https://assets.pippa.io/shows/62fd0ceae0c13d001228edf9/1767475304759-1238c63d-46ad-425d-ada4-fcd455dd5d25.jpeg"},
+ {"name":"Cyclo-Topo","line2":"Des voyageurs à vélo racontent leur aventure, de la préparation à la route.","handle":"","sport":"Cyclisme","url":"https://sportscast.studio/podcasts/45","cover":"https://storage.buzzsprout.com/0y3kdxw0n7trmy3tvt0a2jro0dfc?.jpg"},
+ {"name":"F1 d’une Ère","line2":"La Formule 1 racontée en portraits et en histoires, petites et grandes.","handle":"","sport":"Formule 1","url":"https://sportscast.studio/podcasts/37","cover":"https://image.ausha.co/XOeD3tGgCBnkYW3XvdlkEFa8y1uaa15n6IE7BSYg_1400x1400.jpeg?t=1741646751"},
+ {"name":"Airball","line2":"L’actu NBA en blagues, avec une mauvaise foi assumée.","handle":"","sport":"Basketball","url":"https://sportscast.studio/podcasts/26","cover":"https://assets.pippa.io/shows/68d168bd6f2bb8719fb9201c/show-cover.jpeg"}
+]},
+{"slug":"vendredi-weekend-rugby-confidential","series":"weekend","sport":"Rugby","headline":3,"tagline":1,
+ "name":"Rugby Confidential","line2":"Stade Français – Toulouse · samedi 21 h",
+ "handle":"","url":"https://sportscast.studio/podcasts/14",
+ "cover":"https://static.audiomeans.fr/img/podcast/55c4663e-1360-40ea-807b-a4ed50080fb2.jpg"}
+]}
