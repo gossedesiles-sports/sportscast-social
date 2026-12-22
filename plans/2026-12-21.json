@@ -1,27 +1,237 @@
-{"week":"2026-12-21","posts":[
-{"slug":"mardi-a-decouvrir-tetes-de-fromage","series":"decouvrir","sport":"Football américain","headline":0,"tagline":0,
- "name":"Les Têtes de Fromage","line2":"Le podcast francophone des Packers, à quelques jours du choc de Noël à Chicago.",
- "handle":"","url":"https://sportscast.studio/podcasts/11",
- "cover":"https://medias.podcastics.com/podcastics/podcasts/artwork/les-tetes-de-fromage-le-podcast.JPG.a34a490e8d192016cf725bf585e58876.JPG"},
-{"slug":"jeudi-carrousel","series":"selection","sport":"__multi","headline":"Avant le réveillon, on écoute ça.","tagline":1,"items":[
- {"name":"La Sueur","line2":"Doumbé – Jake Paul : l’analyse et les pronostics avant le combat.","handle":"","sport":"MMA","url":"https://sportscast.studio/episodes/28950","cover":"https://assets.pippa.io/shows/61a771bc0fef2533ad8dec11/1772658026357-36c7eccf-ca32-48f1-b102-9449f78474dc.jpeg"},
- {"name":"Entre les potos","line2":"Servat écarté du staff des Bleus : Galthié prend-il un risque ?","handle":"","sport":"Rugby","url":"https://sportscast.studio/episodes/28929","cover":"https://image.simplecastcdn.com/images/877fa72e-1127-47e2-8a42-20b8d19de7a8/e082ea41-4112-4e6e-adcb-3dcc4d0ef2d1/3000x3000/cropped_1792570581601.jpg?aid=rss_feed"},
- {"name":"Late Football Club","line2":"Marseille deuxième, Regragui à Rennes, Cherki à City : le foot décrypté.","handle":"","sport":"Football","url":"https://sportscast.studio/episodes/28808","cover":"https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44559098/44559098-1759852419058-ff473d08b47d4.jpg"},
- {"name":"RMC Running","line2":"Premier marathon en 2 h 07’48’’ : Étienne Daguinos revient sur Valence.","handle":"","sport":"Running","url":"https://sportscast.studio/episodes/28955","cover":"https://image.simplecastcdn.com/images/1fd73afa-ad51-414f-aa4b-53e39be70a2e/28ccd3cb-5f17-4bd2-957d-eda515436f73/3000x3000/1400-podcasts-rmcrunning.jpg?aid=rss_feed"},
- {"name":"Le Paddock RMC","line2":"Fred Vasseur quitte Ferrari : l’analyse de Jean-Luc Roy.","handle":"","sport":"Formule 1","url":"https://sportscast.studio/episodes/28933","cover":"https://image.simplecastcdn.com/images/458dcd5b-b872-4fac-9d56-7d24de34a30a/09d8d6a5-03bb-4847-8563-38fe4f2513cc/3000x3000/fd54242c-c2d8-493d-bb2b-8d8e2480ae1d.jpg?aid=rss_feed"}
-]},
-{"slug":"vendredi-weekend-basket-time","series":"weekend","sport":"Basketball","headline":0,"tagline":2,
- "name":"Basket Time","line2":"Knicks – Spurs · vendredi 18 h",
- "handle":"","url":"https://sportscast.studio/episodes/28897",
- "cover":"https://image.simplecastcdn.com/images/1fd73afa-ad51-414f-aa4b-53e39be70a2e/a117918b-96ce-4a82-8c7f-7a84357e0b12/3000x3000/1400_podcasts_baskettime_2025.jpg?aid=rss_feed"}
-],
-"radar":[
-{"date":"2026-12-24","event":"Jake Paul – Cédric Doumbé (Dubaï, Coca-Cola Arena)","sport":"Boxe","heure_fr":"soirée, heure à confirmer","statut":"vérifié","source":"https://www.thenationalnews.com/sport/combat-sports/2026/11/02/jake-paul-to-fight-cedric-doumbe-in-dubai-on-christmas-eve/","angles":[{"type":"avant","podcast_id":51,"episode_id":28950,"titre":"Cédric Doumbé vs Jake Paul : ANALYSE & PRONOSTICS"},{"type":"avant","podcast_id":51,"episode_id":28949,"titre":"Cédric Doumbé : des sparrings inquiétants ?"}],"usage":"carrousel 2026-12-24 | à rejouer après (débrief La Sueur)"},
-{"date":"2026-12-25","event":"NBA Noël : Knicks – Spurs (Wembanyama)","sport":"Basketball","heure_fr":"18 h","statut":"vérifié","source":"https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/","angles":[{"type":"avant","podcast_id":27,"episode_id":28897,"titre":"Les Spurs en plein doute, Boston vers le doublé ? (épisode complet)"},{"type":"avant","podcast_id":28,"episode_id":28814,"titre":"CLUTCH - San Antonio vs Boston : qui va gagner la Cup ?"}],"usage":"vendredi 2026-12-25 | à rejouer après"},
-{"date":"2026-12-25","event":"NFL Noël : Packers – Bears, Bills – Broncos, Rams – Seahawks","sport":"Football américain","heure_fr":"19 h / 22 h 30 / 2 h 15","statut":"vérifié","source":"https://www.nfl.com/news/christmas-netflix-2026-nfl-schedule-release","angles":[{"type":"avant","podcast_id":11,"episode_id":27420,"titre":"Épisode #153 - Espoir ou désespoir?"},{"type":"avant","podcast_id":125,"episode_id":28937,"titre":"Podcast NFL - La folle course aux playoffs en NFC"}],"usage":"mardi 2026-12-22 (Têtes de Fromage) | à rejouer après (débrief Tailgate)"},
-{"date":"2026-12-26","event":"Premier League Boxing Day (Newcastle – Man City, Crystal Palace – Arsenal, Hull – Liverpool…)","sport":"Football","heure_fr":"16 h (provisoire)","statut":"à confirmer","source":"https://thefootballfaithful.com/premier-league-boxing-day-fixture-list-2026-27/","angles":[{"type":"avant","podcast_id":7,"episode_id":28808,"titre":"Regragui à Rennes, Marseille deuxième, Cherki doit-il quitter City ?"}],"usage":"carrousel 2026-12-24 (angle indirect) | à rejouer après"},
-{"date":"2026-12-27","event":"Top 14 Boxing Day (J13) : Toulouse – Toulon, Racing 92 – Paris","sport":"Rugby","heure_fr":"21 h 05 / 18 h 05","statut":"vérifié","source":"https://www.allrugby.com/news/top-14-2027-j13-programmation-3924.html","angles":[],"usage":"à rejouer après (Entre les potos, Rugby Confidential)"},
-{"date":"2027-01-01","event":"Rallye Dakar 2027 (départ)","sport":"Automobile","heure_fr":"à confirmer","statut":"à confirmer","source":"https://www.largus.fr/actualite-automobile/dakar-2027-le-parcours-et-les-etapes-de-la-49e-edition-du-rallye-raid-30046559.html","angles":[],"usage":"sans angle"},
-{"date":"2026-12-20","event":"Euro de handball féminin : la France championne d’Europe","sport":"Handball","heure_fr":"passé","statut":"vérifié","source":"https://sportscast.studio/episodes/28978","angles":[{"type":"après","podcast_id":91,"episode_id":28978,"titre":"L'EMISSION - L'équipe de France féminine de handball championne d'Europe !"}],"usage":"à rejouer après (podcast Talk, pas de podcast handball actif)"},
-{"date":"2026-12-19","event":"Top 14 : Stade Français – Toulouse au Stade de France","sport":"Rugby","heure_fr":"passé","statut":"vérifié","source":"https://sportscast.studio/episodes/28927","angles":[{"type":"avant","podcast_id":15,"episode_id":28927,"titre":"Apéro des Potos - J12"}],"usage":"vendredi 2026-12-18 (semaine précédente) | APRÈS à chercher"}
-]}
+{
+ "week": "2026-12-21",
+ "posts": [
+  {
+   "slug": "mardi-a-decouvrir-tetes-de-fromage",
+   "series": "decouvrir",
+   "sport": "Football américain",
+   "headline": 0,
+   "tagline": 0,
+   "name": "Les Têtes de Fromage",
+   "line2": "Le podcast francophone des Packers, à quelques jours du choc de Noël à Chicago.",
+   "handle": "",
+   "url": "https://sportscast.studio/podcasts/11",
+   "cover": "https://medias.podcastics.com/podcastics/podcasts/artwork/les-tetes-de-fromage-le-podcast.JPG.a34a490e8d192016cf725bf585e58876.JPG",
+   "jour": "2026-12-22"
+  },
+  {
+   "slug": "mercredi-une-bleues-handball",
+   "series": "une",
+   "jour": "2026-12-23",
+   "sport": "Handball",
+   "headline": "Les Bleues sont championnes d’Europe.",
+   "tagline": 0,
+   "name": "On refait le sport",
+   "line2": "Euro de handball · 28-18 face à l’Allemagne",
+   "handle": "",
+   "url": "https://sportscast.studio/episodes/28978",
+   "cover": "https://static.audiomeans.fr/img/podcast/11490765-e56e-4980-af51-348ce17524a2.jpg"
+  },
+  {
+   "slug": "jeudi-carrousel",
+   "series": "selection",
+   "sport": "__multi",
+   "headline": "Avant le réveillon, on écoute ça.",
+   "tagline": 1,
+   "items": [
+    {
+     "name": "Contendrz Podcast",
+     "line2": "Pereira – Gane en revanche, Imavov – Strickland 2 : on en parle.",
+     "handle": "",
+     "sport": "MMA",
+     "url": "https://sportscast.studio/episodes/28771",
+     "cover": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43894183/43894183-1750076991174-0772478e53a2c.jpg"
+    },
+    {
+     "name": "KICK-OFF RUGBY",
+     "line2": "Faut-il réformer la Champions Cup ? Le débat avec le Vannetais Léon Boulier.",
+     "handle": "",
+     "sport": "Rugby",
+     "url": "https://sportscast.studio/episodes/27601",
+     "cover": "https://prod-s3-main.s3.eu-west-par.io.cloud.ovh.net/d88026bf-a2b6-4a01-b598-38df7dec9a4d/emission/6678/b89ec293-1a68-420a-9c46-409c7cc19b7b.jpg"
+    },
+    {
+     "name": "Stadium Ligue 1",
+     "line2": "La dernière journée de Ligue 1 de 2026 décortiquée, Olympico compris.",
+     "handle": "",
+     "sport": "Football",
+     "url": "https://sportscast.studio/episodes/27631",
+     "cover": "https://assets.pippa.io/shows/63b94f0d08aab50011d71a60/1694034110901-37b2278023a91f6230eeaa5dcaa0ab3e.jpeg"
+    },
+    {
+     "name": "La Chambre d’Appel",
+     "line2": "Europe de cross : 9 médailles et 4 titres pour les Bleus, le débrief.",
+     "handle": "",
+     "sport": "Athlétisme",
+     "url": "https://sportscast.studio/episodes/27941",
+     "cover": "https://image.ausha.co/mLIGguG5m2XWGS9kqeSi05R3wtcQ1yUghJ8hVAM7_1400x1400.jpeg?t=1741079484"
+    },
+    {
+     "name": "Le Paddock RMC",
+     "line2": "Fred Vasseur quitte Ferrari : l’analyse de Jean-Luc Roy.",
+     "handle": "",
+     "sport": "Formule 1",
+     "url": "https://sportscast.studio/episodes/28933",
+     "cover": "https://image.simplecastcdn.com/images/458dcd5b-b872-4fac-9d56-7d24de34a30a/09d8d6a5-03bb-4847-8563-38fe4f2513cc/3000x3000/fd54242c-c2d8-493d-bb2b-8d8e2480ae1d.jpg?aid=rss_feed"
+    }
+   ],
+   "jour": "2026-12-24"
+  },
+  {
+   "slug": "vendredi-weekend-basket-time",
+   "series": "weekend",
+   "sport": "Basketball",
+   "headline": 0,
+   "tagline": 2,
+   "name": "Basket Time",
+   "line2": "Knicks – Spurs · vendredi 18 h",
+   "handle": "",
+   "url": "https://sportscast.studio/episodes/28897",
+   "cover": "https://image.simplecastcdn.com/images/1fd73afa-ad51-414f-aa4b-53e39be70a2e/a117918b-96ce-4a82-8c7f-7a84357e0b12/3000x3000/1400_podcasts_baskettime_2025.jpg?aid=rss_feed",
+   "jour": "2026-12-25"
+  }
+ ],
+ "radar": [
+  {
+   "date": "2026-12-24",
+   "event": "Jake Paul – Cédric Doumbé (Dubaï, Coca-Cola Arena)",
+   "sport": "Boxe",
+   "heure_fr": "soirée, heure à confirmer",
+   "statut": "vérifié",
+   "source": "https://www.thenationalnews.com/sport/combat-sports/2026/11/02/jake-paul-to-fight-cedric-doumbe-in-dubai-on-christmas-eve/",
+   "angles": [
+    {
+     "type": "avant",
+     "podcast_id": 51,
+     "episode_id": 28950,
+     "titre": "Cédric Doumbé vs Jake Paul : ANALYSE & PRONOSTICS"
+    },
+    {
+     "type": "avant",
+     "podcast_id": 51,
+     "episode_id": 28949,
+     "titre": "Cédric Doumbé : des sparrings inquiétants ?"
+    }
+   ],
+   "usage": "à rejouer après (La Sueur déjà prise en décembre → janvier)"
+  },
+  {
+   "date": "2026-12-25",
+   "event": "NBA Noël : Knicks – Spurs (Wembanyama)",
+   "sport": "Basketball",
+   "heure_fr": "18 h",
+   "statut": "vérifié",
+   "source": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/",
+   "angles": [
+    {
+     "type": "avant",
+     "podcast_id": 27,
+     "episode_id": 28897,
+     "titre": "Les Spurs en plein doute, Boston vers le doublé ? (épisode complet)"
+    },
+    {
+     "type": "avant",
+     "podcast_id": 28,
+     "episode_id": 28814,
+     "titre": "CLUTCH - San Antonio vs Boston : qui va gagner la Cup ?"
+    }
+   ],
+   "usage": "vendredi 2026-12-25 | à rejouer après"
+  },
+  {
+   "date": "2026-12-25",
+   "event": "NFL Noël : Packers – Bears, Bills – Broncos, Rams – Seahawks",
+   "sport": "Football américain",
+   "heure_fr": "19 h / 22 h 30 / 2 h 15",
+   "statut": "vérifié",
+   "source": "https://www.nfl.com/news/christmas-netflix-2026-nfl-schedule-release",
+   "angles": [
+    {
+     "type": "avant",
+     "podcast_id": 11,
+     "episode_id": 27420,
+     "titre": "Épisode #153 - Espoir ou désespoir?"
+    },
+    {
+     "type": "avant",
+     "podcast_id": 125,
+     "episode_id": 28937,
+     "titre": "Podcast NFL - La folle course aux playoffs en NFC"
+    }
+   ],
+   "usage": "mardi 2026-12-22 (Têtes de Fromage) | à rejouer après (débrief Tailgate)"
+  },
+  {
+   "date": "2026-12-26",
+   "event": "Premier League Boxing Day (Newcastle – Man City, Crystal Palace – Arsenal, Hull – Liverpool…)",
+   "sport": "Football",
+   "heure_fr": "16 h (provisoire)",
+   "statut": "à confirmer",
+   "source": "https://thefootballfaithful.com/premier-league-boxing-day-fixture-list-2026-27/",
+   "angles": [
+    {
+     "type": "avant",
+     "podcast_id": 7,
+     "episode_id": 28808,
+     "titre": "Regragui à Rennes, Marseille deuxième, Cherki doit-il quitter City ?"
+    }
+   ],
+   "usage": "à rejouer après"
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Top 14 Boxing Day (J13) : Toulouse – Toulon, Racing 92 – Paris",
+   "sport": "Rugby",
+   "heure_fr": "21 h 05 / 18 h 05",
+   "statut": "vérifié",
+   "source": "https://www.allrugby.com/news/top-14-2027-j13-programmation-3924.html",
+   "angles": [],
+   "usage": "à rejouer après (Entre les potos, Rugby Confidential)"
+  },
+  {
+   "date": "2027-01-01",
+   "event": "Rallye Dakar 2027 (départ)",
+   "sport": "Automobile",
+   "heure_fr": "à confirmer",
+   "statut": "à confirmer",
+   "source": "https://www.largus.fr/actualite-automobile/dakar-2027-le-parcours-et-les-etapes-de-la-49e-edition-du-rallye-raid-30046559.html",
+   "angles": [],
+   "usage": "sans angle"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "Euro de handball féminin : la France championne d’Europe",
+   "sport": "Handball",
+   "heure_fr": "passé · 28-18 face à l’Allemagne",
+   "statut": "vérifié",
+   "source": "https://www.sudradio.fr/sport-rugby/sport/euro-de-hand-les-bleues-couvertes-dor",
+   "angles": [
+    {
+     "type": "après",
+     "podcast_id": 91,
+     "episode_id": 28978,
+     "titre": "L'EMISSION - L'équipe de France féminine de handball championne d'Europe !"
+    }
+   ],
+   "usage": "une 2026-12-23",
+   "francais": true
+  },
+  {
+   "date": "2026-12-19",
+   "event": "Top 14 : Stade Français – Toulouse au Stade de France",
+   "sport": "Rugby",
+   "heure_fr": "passé",
+   "statut": "vérifié",
+   "source": "https://sportscast.studio/episodes/28927",
+   "angles": [
+    {
+     "type": "avant",
+     "podcast_id": 15,
+     "episode_id": 28927,
+     "titre": "Apéro des Potos - J12"
+    }
+   ],
+   "usage": "vendredi 2026-12-18 (semaine précédente) | APRÈS à chercher"
+  }
+ ]
+}
