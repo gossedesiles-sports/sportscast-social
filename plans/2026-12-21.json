@@ -12,12 +12,13 @@
    "handle": "",
    "url": "https://sportscast.studio/podcasts/11",
    "cover": "https://medias.podcastics.com/podcastics/podcasts/artwork/les-tetes-de-fromage-le-podcast.JPG.a34a490e8d192016cf725bf585e58876.JPG",
-   "jour": "2026-12-22"
+   "jour": "2026-12-22",
+   "statut": "annulé"
   },
   {
    "slug": "mercredi-une-bleues-handball",
    "series": "une",
-   "jour": "2026-12-23",
+   "jour": "2026-12-22",
    "sport": "Handball",
    "headline": "Les Bleues sont championnes d’Europe.",
    "tagline": 0,
@@ -25,7 +26,8 @@
    "line2": "Euro de handball · 28-18 face à l’Allemagne",
    "handle": "",
    "url": "https://sportscast.studio/episodes/28978",
-   "cover": "https://static.audiomeans.fr/img/podcast/11490765-e56e-4980-af51-348ce17524a2.jpg"
+   "cover": "https://static.audiomeans.fr/img/podcast/11490765-e56e-4980-af51-348ce17524a2.jpg",
+   "statut": "publié"
   },
   {
    "slug": "jeudi-carrousel",
@@ -75,7 +77,8 @@
      "cover": "https://image.simplecastcdn.com/images/458dcd5b-b872-4fac-9d56-7d24de34a30a/09d8d6a5-03bb-4847-8563-38fe4f2513cc/3000x3000/fd54242c-c2d8-493d-bb2b-8d8e2480ae1d.jpg?aid=rss_feed"
     }
    ],
-   "jour": "2026-12-24"
+   "jour": "2026-12-24",
+   "statut": "annulé"
   },
   {
    "slug": "vendredi-weekend-basket-time",
@@ -88,7 +91,8 @@
    "handle": "",
    "url": "https://sportscast.studio/episodes/28897",
    "cover": "https://image.simplecastcdn.com/images/1fd73afa-ad51-414f-aa4b-53e39be70a2e/a117918b-96ce-4a82-8c7f-7a84357e0b12/3000x3000/1400_podcasts_baskettime_2025.jpg?aid=rss_feed",
-   "jour": "2026-12-25"
+   "jour": "2026-12-25",
+   "statut": "annulé"
   }
  ],
  "radar": [

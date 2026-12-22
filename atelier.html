@@ -289,7 +289,7 @@ function caption(){
   const tags=['#podcast','#'+(isMulti()||GENERIC_SPORTS.includes(sportName())?'sport':slugTag(sportName())),'#sportscast'].join(' ');
   if(isCarousel()){
     const list=state.items.map((it,k)=>`${k+1}. ${it.name||'[Nom du podcast]'}${atHandle(it.handle)?' ('+atHandle(it.handle)+')':''}`).join('\n');
-    return `${headlineText()}\n\n${list}\n\n🎧 Écoute gratuite sur sportscast.studio (lien en bio)\n\n${tags}`;
+    return `${headlineText()}\n\n${list}\n\n🎧 Crée ton compte gratuit et écoute sur sportscast.studio (lien en bio)\n\n${tags}`;
   }
   const name=val('name','[Nom du podcast]'),h=atHandle($('#handle').value),l2=$('#line2').value.trim();
   const who=h?`${name} (${h})`:name;let first;
@@ -298,7 +298,7 @@ function caption(){
   else if(state.series==='une'){const sub=l2?(/[.!?…]$/.test(l2)?l2:l2+'.'):'';first=`${headlineText()}${sub?'\n\n'+sub:''}${name&&state.cover?'\n\nÀ écouter : '+who+'.':''}`}
   else if(state.series==='weekend')first=`${l2?l2+'. ':''}Pour ton week-end, on te conseille ${who}.`;
   else first=`Notre coup de cœur de la semaine : ${who}.${l2?' '+l2:''}`;
-  return `${first}\n\n🎧 Écoute gratuite sur sportscast.studio (lien en bio)\n\n${tags}`;
+  return `${first}\n\n🎧 Crée ton compte gratuit et écoute sur sportscast.studio (lien en bio)\n\n${tags}`;
 }
 
 /* ---------- interface ---------- */

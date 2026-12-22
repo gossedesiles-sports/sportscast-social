@@ -1,0 +1,1175 @@
+{
+ "regle": "Taguer en collaborateur (instagramData.collaborators) seulement type podcast ou animateur au statut trouvé ; type media : mention dans la légende seulement ; à vérifier : Yannick confirme avant ; introuvable : compte à ajouter.",
+ "comptes": [
+  {
+   "podcast_id": 5,
+   "handle": "decathlon",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://conseilsport.decathlon.fr/adn-dathlete-le-podcast-sport-de-decathlon",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 6,
+   "handle": "rtl_france",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/rtl_france/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 7,
+   "handle": "latefootballclub",
+   "type": "podcast",
+   "statut": "à vérifier",
+   "source": "https://www.instagram.com/latefootballclub/",
+   "note": "nom vu en recherche, bio non lue",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 8,
+   "handle": "ligue1mcdonalds",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/ligue1mcdonalds/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 9,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 10,
+   "handle": "ligue1mcdonalds",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/ligue1mcdonalds/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 11,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "https://x.com/TetesdeFromage",
+   "note": "compte X seulement",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 12,
+   "handle": "ligue1mcdonalds",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/ligue1mcdonalds/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 13,
+   "handle": "gauthierbaudin",
+   "type": "animateur",
+   "statut": "trouvé",
+   "source": "https://podcast.ausha.co/la-cuillere-le-podcast-rugby-par-gauthier-baudin",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 14,
+   "handle": "nouvellesecoutes",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/nouvellesecoutes/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 15,
+   "handle": "rmcsport",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/rmcsport/",
+   "note": "ne pas utiliser @entrelespotos (club amateur homonyme)",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 16,
+   "handle": "boucherieovalie",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://boucherie-ovalie.org/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 17,
+   "handle": "sudradiorugby",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/sudradiorugby/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 18,
+   "handle": "midi.olympique",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/midi.olympique/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 19,
+   "handle": "lacravate",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://lacravate.io/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 20,
+   "handle": "rmcsport",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/rmcsport/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 21,
+   "handle": "rmcsport",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/rmcsport/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 22,
+   "handle": "winamax.sport",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/winamax.sport/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 23,
+   "handle": "lequipe",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/lequipe/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 24,
+   "handle": "fftennis",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/fftennis/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 25,
+   "handle": "lequipe",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/lequipe/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 26,
+   "handle": "airball_axel_urbain",
+   "type": "podcast",
+   "statut": "à vérifier",
+   "source": "https://www.instagram.com/airball_axel_urbain/",
+   "note": "nom vu en recherche, bio non lue",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 27,
+   "handle": "rmcsport",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/rmcsport/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 28,
+   "handle": "winamax.sport",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/winamax.sport/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 29,
+   "handle": "qibasket",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.qibasket.net/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 30,
+   "handle": "ouestfrance_sports",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/ouestfrance_sports/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 31,
+   "handle": "iletaitunefoislebasketball",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://podcast.ausha.co/il-etait-une-fois-le-basket-ball/l-hstoire-du-slam-dunk-contest",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 32,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 33,
+   "handle": "be_basket",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.bebasket.fr/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 34,
+   "handle": "onrefaitlaf1",
+   "type": "podcast",
+   "statut": "à vérifier",
+   "source": "https://www.instagram.com/onrefaitlaf1/",
+   "note": "nom vu en recherche seulement",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 35,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "compte X La_Touche_F1 seulement",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 36,
+   "handle": "lepaddockpodcast",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://linktr.ee/lepaddockpodcast",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 37,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 39,
+   "handle": "lequipe_f1",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/lequipe_f1/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 40,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 41,
+   "handle": "100__cyclisme",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://podcloud.fr/podcast/100-cyclisme",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 42,
+   "handle": "ouestfrance_sports",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/ouestfrance_sports/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 44,
+   "handle": "pausevelo",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://pausevelo.com/",
+   "note": "pas pause.velo",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 45,
+   "handle": "cyclotopo",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://cyclotopo.fr/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 46,
+   "handle": "cyclismerevue",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://cyclismerevue.be/tag/podcast",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 47,
+   "handle": "media_vcn",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/media_vcn/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 48,
+   "handle": "aurahandball",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/aurahandball/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 49,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 50,
+   "handle": "handtraineur",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://hand-traineur.lepodcast.fr",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 51,
+   "handle": "lasueur",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://lasueur.com/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 53,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "compte X FqMMA seulement",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 54,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 55,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 56,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 57,
+   "handle": "rmc.running",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/rmc.running/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 58,
+   "handle": "culotte_trail",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/culotte_trail/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 59,
+   "handle": "safepacemedia",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://podcast.ausha.co/safe-pace-le-podcast-des-sports-d-endurance/premier-trail-utmb-d-hugo-clement",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 60,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 61,
+   "handle": "rtl_france",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/rtl_france/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 62,
+   "handle": "endorphine.podcast",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://podnews.net/podcast/iq4d2",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 63,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 64,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 65,
+   "handle": "rmcsport",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/rmcsport/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 68,
+   "handle": "campus.coach",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/campus.coach/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 69,
+   "handle": "rudycoiasp",
+   "type": "animateur",
+   "statut": "trouvé",
+   "source": "https://www.rudycoia.com/qui-suis-je/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 70,
+   "handle": "publicsenat",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/publicsenat/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 71,
+   "handle": "extraterrien.podcast",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/extraterrien.podcast/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 72,
+   "handle": "danslateteduncoureur",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/danslateteduncoureur/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 73,
+   "handle": "courseepique.podcast",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/courseepique.podcast/",
+   "note": "pas @courseepique (ancien compte)",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 75,
+   "handle": "km42podcast",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/km42podcast/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 78,
+   "handle": "secretsdejudokas",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/secretsdejudokas/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 79,
+   "handle": "tennismagazinefrance",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/tennismagazinefrance/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 80,
+   "handle": "lasource.io",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.lasource.io/podcasts",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 82,
+   "handle": "winamax.sport",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.podcastics.com/podcast/lechappee/",
+   "note": "ne pas taguer @lechappeepodcast (autre podcast)",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 83,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 84,
+   "handle": "lespedaleuses",
+   "type": "podcast",
+   "statut": "à vérifier",
+   "source": "https://podcast.ausha.co/les-pedaleuses",
+   "note": "profil non ouvert, ancien nom @lasportiveoutdoor",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 85,
+   "handle": "hemotion_france",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://hemotion.fr/pages/formation-sports",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 86,
+   "handle": "bpmsportsradio",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://arsenalsports.ca/fr",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 87,
+   "handle": "eurosportfr",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/eurosportfr/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 88,
+   "handle": "europe1",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/europe1/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 89,
+   "handle": "francetvsport",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/francetvsport/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 90,
+   "handle": "rmcsport",
+   "type": "media",
+   "statut": "à vérifier",
+   "source": "https://www.instagram.com/rmcsport/",
+   "note": "doublon possible @rmc_sport : vérifier lequel est officiel",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 91,
+   "handle": "rtl_france",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/rtl_france/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 93,
+   "handle": "beinsports_fr",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.beinsports.com/fr-fr/podcasts",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 94,
+   "handle": "rtl_france",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/rtl_france/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 95,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "candidat @takedown.fr non prouvé",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 96,
+   "handle": "rmcsport",
+   "type": "media",
+   "statut": "à vérifier",
+   "source": "https://www.instagram.com/rmcsport/",
+   "note": "doublon possible @rmc_sport",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 97,
+   "handle": "francetvsport",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/francetvsport/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 98,
+   "handle": "entreathletes.podcast",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://shows.acast.com/cross-run",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 99,
+   "handle": "la_france_du_foot",
+   "type": "podcast",
+   "statut": "à vérifier",
+   "source": "https://www.instagram.com/la_france_du_foot/",
+   "note": "nom vu en recherche, bio non lue",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 100,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 103,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 104,
+   "handle": "stade_francais_paris",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.stade.fr/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 106,
+   "handle": "rmcsport",
+   "type": "media",
+   "statut": "à vérifier",
+   "source": "https://www.instagram.com/rmcsport/",
+   "note": "doublon possible @rmc_sport",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 107,
+   "handle": "sportpowher",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://podcast.ausha.co/coalition",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 108,
+   "handle": "cheriefm",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.cheriefm.fr/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 109,
+   "handle": "redbullborahansgrohe",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/redbullborahansgrohe/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 110,
+   "handle": "pierrodeca",
+   "type": "animateur",
+   "statut": "à vérifier",
+   "source": "https://www.instagram.com/pierrodeca/",
+   "note": "rattachement indirect",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 111,
+   "handle": "ffsportauto",
+   "type": "media",
+   "statut": "à vérifier",
+   "source": "https://www.instagram.com/ffsportauto/",
+   "note": "confirmation indirecte",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 112,
+   "handle": "ffvoile",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.ffvoile.fr/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 113,
+   "handle": "racingclubdefrance_officiel",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://racingclubdefrance.fr/fr/nous-suivre",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 115,
+   "handle": "be_basket",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://bebasket.fr/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 116,
+   "handle": "sportcast.mbaesg",
+   "type": "podcast",
+   "statut": "à vérifier",
+   "source": "https://www.instagram.com/sportcast.mbaesg",
+   "note": "seule preuve : site web du flux",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 117,
+   "handle": "fsasptt",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/fsasptt/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 118,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 119,
+   "handle": "ouestfrance_sports",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/ouestfrance_sports/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 120,
+   "handle": "handisportofficiel",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/handisportofficiel/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 121,
+   "handle": "ouestfrance_sports",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/ouestfrance_sports/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 122,
+   "handle": "rtl_france",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/rtl_france/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 123,
+   "handle": "lereveilsportif",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://podcast.ausha.co/le-reveil-sportif-3",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 125,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "compte X tailgatepodfr seulement",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 126,
+   "handle": "ouestfrance_sports",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/ouestfrance_sports/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 127,
+   "handle": "sudradiorugby",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/sudradiorugby/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 130,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 132,
+   "handle": "afterfootrmc",
+   "type": "podcast",
+   "statut": "à vérifier",
+   "source": "https://www.instagram.com/afterfootrmc/",
+   "note": "nom vu en recherche",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 133,
+   "handle": "iciarmorique_officiel",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/iciarmorique_officiel/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 134,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 135,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 136,
+   "handle": "kahikusu",
+   "type": "animateur",
+   "statut": "trouvé",
+   "source": "https://linktr.ee/kahikusu",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 137,
+   "handle": "lequipe",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/lequipe/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 138,
+   "handle": "championnesdumonde",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://podcast.ausha.co/championnes-du-monde-2/soiree-pyjama-avec-estelle-nze-minko-championne-olympique-de-handball-a-tokyo",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 139,
+   "handle": "devenir_triathlete",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://devenirtriathlete.com",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 140,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "comptes homonymes (wiloo_foot, wiloo, wilooofficial) : à confirmer à la main",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 141,
+   "handle": "alternaspvb",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/alternaspvb/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 142,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 143,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 144,
+   "handle": "ffvolley",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://podcast.ausha.co/ensemble/trevor-clevenot-le-guide-des-bleus",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 145,
+   "handle": "canetbeachlab",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://podcast.ausha.co/canetbeachlab",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 146,
+   "handle": "athletesmondiaux",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://podcast.ausha.co/athletesmondiaux",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 147,
+   "handle": "lachambredappel",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://podcast.ausha.co/la-chambre-d-appel/duplantis-battu-debrief-diamond-league-stockholm",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 148,
+   "handle": "radiosportsfr",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://radiosports.fr/nous-suivre",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 149,
+   "handle": "frenchtrack",
+   "type": "podcast",
+   "statut": "trouvé",
+   "source": "https://www.podcastics.com/podcast/episode/french-track-lucas-domergue-ep-30-vice-champion-deurope-etoile-montante-famille-dathlete-419577/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 150,
+   "handle": "lespritdujudo",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://www.instagram.com/lespritdujudo/",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 151,
+   "handle": "",
+   "type": "",
+   "statut": "introuvable",
+   "source": "",
+   "note": "",
+   "maj": "2026-12-22"
+  },
+  {
+   "podcast_id": 152,
+   "handle": "esg.sport",
+   "type": "media",
+   "statut": "trouvé",
+   "source": "https://esg-sport.com",
+   "note": "",
+   "maj": "2026-12-22"
+  }
+ ]
+}
