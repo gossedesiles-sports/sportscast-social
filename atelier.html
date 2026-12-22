@@ -153,6 +153,10 @@ const SERIES={
     bg:C.black,fg:C.white,accent:C.green,vert:C.white,head:C.green,shadow:C.white,panel:'#1A1A1A',
     line2:'Le mot de la rédaction',line2Ph:'Une heure d’histoire du basket, racontée comme un film.',meta:false,
     heads:['Le podcast qu’on a adoré.','À écouter tranquillement.','Prends le temps, ça vaut le coup.','Pour ton dimanche.']},
+  une:{label:'À la une',day:'Au choix',vertical:'À LA UNE',campaign:'a-la-une',text:true,
+    bg:C.green,fg:C.black,accent:C.black,vert:C.black,head:C.black,shadow:C.black,panel:'#0A0A0A',
+    line2:'Sous-titre (facultatif)',line2Ph:'Euro de handball · 28-18 face à l’Allemagne',meta:false,
+    heads:['Le sport, ça s’écoute aussi.','Tous les podcasts sport, au même endroit.','Mets le son, on s’occupe du reste.','Ton sport, sans pause.']},
   selection:{label:'Carrousel',day:'Au choix',campaign:'carrousel',carousel:true,
     bg:C.black,fg:C.white,accent:C.green,vert:C.green,head:C.white,shadow:C.green,panel:'#1A1A1A',
     heads:[]}
@@ -161,7 +165,7 @@ const SEL_SPORT=['{n} podcasts {sport} à écouter.','Notre sélection {sport}.'
 const SEL_GENERIC=['Le choix de la rédac.','Cette semaine, on écoute ça.','Ce week-end, on écoute ça.','{n} podcasts pour ta semaine.','Notre sélection de la semaine.'];
 const SEL_MULTI=['{n} sports, {n} podcasts.'];
 const MULTI='__multi';
-const ORDER=['decouvrir','episode','weekend','coeur','selection'];
+const ORDER=['decouvrir','episode','weekend','coeur','une','selection'];
 const MIN_ITEMS=2,MAX_ITEMS=5;
 const $=s=>document.querySelector(s);
 const store={get(k,d){try{const v=localStorage.getItem('sc_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('sc_'+k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem('sc_'+k)}catch(e){}}};
@@ -206,8 +210,26 @@ function coverBox(s,src,x,y,size,shadow){let g=`<rect x="${x+shadow}" y="${y+sha
 function headLines(s,text,y0,maxSize,minSize,lines,color){const h=fit(text,maxSize,minSize,952,lines);const lh=h.size*1.04;let g='';let y=h.lines.length===1&&lines===2?y0+50:y0+(maxSize-h.size)*0.6;y=Math.max(y,252+h.size*0.98);h.lines.forEach((l,i)=>g+=T(64,y+i*lh,h.size,color||s.head,l,'letter-spacing="-1.5"'));return g}
 function vertical(s,text,cx,cy,cs,maxSize){let vs=maxSize;while(tw(text,vs)>cs&&vs>40)vs-=2;return `<g transform="translate(165 ${cy+cs}) rotate(-90)">${T(0,0,vs,s.vert,text)}</g>`}
 
+/* ---------- post « À la une » : texte d’abord, cover facultative ---------- */
+function buildUne(format,forExport){
+  const s=SERIES[state.series],W=1080,H=format==='story'?1920:1350,dy=format==='story'?200:0;
+  const name=$('#name').value.trim(),l2=$('#line2').value.trim(),has=!!state.cover;
+  let g=`<rect width="${W}" height="${H}" fill="${s.bg}"/><g transform="translate(0 ${dy})">`;
+  g+=header(s,s.label.toUpperCase(),GENERIC_SPORTS.includes(sportName())?'SPORTSCAST':sportName().toUpperCase());
+  const cs=230,cy=1189-40-cs,bottom=has?cy-50:1150;
+  const sub=l2?fit(l2,40,30,952,3):null,subH=sub?60+(sub.lines.length-1)*sub.size*1.25+sub.size:0;
+  let h,lh;for(let z=150;z>=60;z-=4){h=fit(headlineText(),z,z,952,4);lh=h.size*1.02;if(290+h.size*0.9+(h.lines.length-1)*lh+subH<=bottom)break}
+  let y=290+h.size*0.9;
+  h.lines.forEach((l,i)=>g+=T(64,y+i*lh,h.size,s.head,l,'letter-spacing="-2"'));y+=(h.lines.length-1)*lh;
+  if(sub){y+=60+sub.size*0.4;sub.lines.forEach((l,i)=>g+=T(64,y+i*sub.size*1.25,sub.size,s.fg,l,'opacity="0.8"'));}
+  if(has){const cx=64;g+=coverBox(s,state.cover,cx,cy,cs,12);
+    if(name){const nf=fit(name,40,28,640,1);g+=T(cx+cs+40,cy+cs/2-6,22,s.fg,'À ÉCOUTER','letter-spacing="1.5" opacity="0.7"')+T(cx+cs+40,cy+cs/2+40,nf.size,s.fg,nf.lines[0]);}}
+  g+=footer(s,format==='story'?(name?'Écoute-le : lien juste en dessous ↓':'sportscast.studio ↓'):'Écoute gratuite — sportscast.studio')+'</g>';
+  return wrapSVG(W,H,g,forExport);
+}
 /* ---------- post simple ---------- */
 function buildPost(format,forExport){
+  if(SERIES[state.series].text)return buildUne(format,forExport);
   const s=SERIES[state.series],W=1080,H=format==='story'?1920:1350,dy=format==='story'?200:0;
   const name=val('name','Nom du podcast'),l2=val('line2',s.line2Ph);
   const meta=[sportName().toUpperCase()];if(s.meta){const d=$('#duree').value.trim(),dt=$('#date').value.trim();if(d)meta.push(d.toUpperCase());if(dt)meta.push(dt.toUpperCase())}
@@ -273,6 +295,7 @@ function caption(){
   const who=h?`${name} (${h})`:name;let first;
   if(state.series==='decouvrir')first=`${headlineText()} On te fait découvrir ${who}.`;
   else if(state.series==='episode')first=`Nouvel épisode ${/^[aeiouyhàâéèêëîïôûœ]/i.test(name)?'d’':'de '}${who}${l2?' : « '+l2+' »':''}.`;
+  else if(state.series==='une'){const sub=l2?(/[.!?…]$/.test(l2)?l2:l2+'.'):'';first=`${headlineText()}${sub?'\n\n'+sub:''}${name&&state.cover?'\n\nÀ écouter : '+who+'.':''}`}
   else if(state.series==='weekend')first=`${l2?l2+'. ':''}Pour ton week-end, on te conseille ${who}.`;
   else first=`Notre coup de cœur de la semaine : ${who}.${l2?' '+l2:''}`;
   return `${first}\n\n🎧 Écoute gratuite sur sportscast.studio (lien en bio)\n\n${tags}`;
